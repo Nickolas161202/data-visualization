@@ -29,7 +29,7 @@
 >
 > - Indique abaixo onde está, dentro deste repositório, o código-fonte usado para gerar a visualização.
 
-- **Arquivo principal**: <mark>`<preencher>`</mark>
+- **Arquivo principal**: <mark>`src\labfcg.py`</mark>
 - **Arquivos complementares (se houver)**: <mark>`<preencher>`</mark>
 
 ## Imagem da visualização gerada
@@ -41,7 +41,7 @@
 
 <mark>`<preencher abaixo>`</mark>
 
-![Visualização resultante](imagem-da-visualizacao.png)
+![Visualização resultante](src\scatter.png)
 
 ## Descrição da visualização
 
@@ -52,7 +52,7 @@
 > - Escreva um texto curto explicando como interpretar a visualização. Descreva os elementos visuais, eixos, cores, símbolos ou interações relevantes.
 > - Este texto seria a legenda (*caption*) que acompanharia a figura em uma publicação, por exemplo.
 
-<mark>`<preencher>`</mark>
+<mark>`O gráfico mostra a comparação de poder de compra(AIC), horas anuais trabalhadas e poder de compra por GDP (PIB) para países da OECD em 2024. Quanto mais à esquerda, menos horas trabalhadas, quanto mais acima, maior o poder de compra per capita. Em relação às cores, quanto mais clara a cor, maior a fração de PIB per capita e AIC per capita.  `</mark>
 
 ### Conclusão demonstrada pela visualização
 
@@ -61,4 +61,4 @@
 > - Escreva uma conclusão curta sobre os dados com base na visualização.
 > - Explique qual insight, padrão ou tendência pode ser observado.
 
-<mark>`<preencher>`</mark>
+<mark>`O objetivo desta investigação é observar o quanto do PIB  do país retorna como poder de compra para os países da OECD. Todos os dados utilizaram 2024 como ano de referência, GDP e AIC estão normalizados em relação ao poder de compra por dólar no país. Pelo gráfico`</mark>
